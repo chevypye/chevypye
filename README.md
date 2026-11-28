@@ -2,7 +2,8 @@
 
 <picture> 
 
-<img width="735" height="437" alt="image" src="https://github.com/user-attachments/assets/b3a6b639-a711-48a1-b9db-3b260ce579c7" />
+<img width="735" height="441" alt="image" src="https://github.com/user-attachments/assets/44b7f9f1-b462-495d-a8eb-8c129217037f" />
+
 
   
 </picture>
