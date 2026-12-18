@@ -1,4 +1,4 @@
-Heya, know more in other webs (˶ᵔ ᵕ ᵔ˶)
+(˶ᵔ ᵕ ᵔ˶)
 
 <picture> 
 
